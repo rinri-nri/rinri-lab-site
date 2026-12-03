@@ -1,0 +1,157 @@
+"番号" = 34
+"題" = "なぜネットでは外国人への否定的な意見がよく目に入るのか？"
+"サムネ" = "034.png"
+"疑問の数" = 26
+"勉強したこと" = ["多数派の錯覚", "利用可能性ヒューリスティック", "少数の人が大半を書く、という SNS の形"]
+
+[["流れ"]]
+"疑問" = "否定的な声は、何人が書いているのか？"
+"分かったこと" = "ヤフーニュースの2週間分のコメント（2016年）では、韓国や朝鮮の人についての35,834件を11,496人が書き、上位1%（114人）だけで4分の1を占めた。炎上でも、偽ニュースでも、英国の移民の投稿でも、少ない人がたくさん書いていた。"
+
+[["流れ"]]
+"疑問" = "なぜ、少数の声ばかり目に入るのか？"
+"分かったこと" = "相手の陣営を指す言葉が入った投稿ほど共有されやすく、おすすめの並びも見える投稿を変える。1万人のネットワークを作って試すと、2割の人だけが持つ意見でも、つながりの多い人が持つと、一人ひとりの周りでは平均6割に見えた。"
+
+[["流れ"]]
+"疑問" = "私たちは、どれくらい見誤っているのか？"
+"分かったこと" = "ひどく攻撃的なコメントを書いた人は、アメリカの掲示板の利用者の3%。聞かれた人の答えは平均43%だった。日本に住む外国人は100人中約3人だが、3割の人が20人以上と答えた。量は見ていても、人数は見えていない。"
+
+[["流れ"]]
+"疑問" = "結局、なぜ外国人への否定的な意見がよく目に入るのか？"
+"分かったこと" = "ネットで見えるのは人の数ではなく、少ない人が大量に書いた量だから。ただし、否定的な見方が少ないわけではない。外国人の受け入れに反対する人は、2024年の36%から2026年の56%に増えた（27〜60歳への調査）。"
+
+[["まとめ"]]
+"画像" = "034_summary_01.png"
+"題" = "否定的な声は、何人が書いているのか"
+
+[["まとめ"]]
+"画像" = "034_summary_02.png"
+"題" = "なぜ、少数の声ばかり目に入るのか"
+
+[["まとめ"]]
+"画像" = "034_summary_03.png"
+"題" = "私たちは、どれくらい見誤っているのか"
+
+[["まとめ"]]
+"画像" = "034_summary_04.png"
+"題" = "なぜネットでは外国人への否定的な意見がよく目に入るのか"
+
+# 「時刻」はその出典が出る章の頭（VideoProject の 完成/YouTubeチャプター.txt）
+[["出典"]]
+"時刻" = "0:00"
+"題" = "インターネット上におけるコリアンに対するレイシズムと対策の効果"
+"著者" = "曺慶鎬, 2017（応用社会学研究）。数字は韓東賢の解説記事による"
+"url" = "https://news.yahoo.co.jp/expert/articles/2ac5e682dfb56d265a89e8113b7e22f52e7ec4cc"
+"一言" = "ヤフーニュースの2週間分のコメント313万件から、韓国や朝鮮の人についてのコメントを抜き出し、誰が書いたかを数えた研究。"
+
+[["出典"]]
+"時刻" = "0:49"
+"題" = "令和元年版 情報通信白書「誰が炎上に加わっているのか」"
+"著者" = "総務省, 2019"
+"url" = "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r01/html/nd114310.html"
+"一言" = "約2万人に聞き、この1年に炎上へ書き込んだ人の割合を出した調査。"
+
+[["出典"]]
+"時刻" = "0:49"
+"題" = "炎上加担、実際は40万人に1人"
+"著者" = "ITmedia NEWS, 2023（山口真一の講演の報道）"
+"url" = "https://www.itmedia.co.jp/news/article/2306/29/1230629142/"
+"一言" = "炎上1件あたり、批判を書いた人がネットの利用者の何人に1人かを計算した話。"
+
+[["出典"]]
+"時刻" = "0:49"
+"題" = "Supersharers of fake news on Twitter"
+"著者" = "Baribi-Bartov, Swire-Thompson & Grinberg, 2024（Science）"
+"url" = "https://www.science.org/doi/10.1126/science.adl4435"
+"一言" = "2020年の米大統領選で、偽ニュースの共有の8割を2,107人が出していたことを示した研究。"
+
+[["出典"]]
+"時刻" = "0:49"
+"題" = "Understanding anti-immigration sentiment spreading on Twitter"
+"著者" = "Nasuto & Rowe, 2024（PLOS ONE）"
+"url" = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11373840/"
+"一言" = "英国の移民についての投稿を、反対する側と賛成する側に分け、誰が書いたかを比べた研究。"
+
+[["出典"]]
+"時刻" = "2:46"
+"題" = "Out-group animosity drives engagement on social media"
+"著者" = "Rathje, Van Bavel & van der Linden, 2021（PNAS）"
+"url" = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8256037/"
+"一言" = "米国の約270万件の投稿で、相手の陣営を指す言葉と共有されやすさの関係を調べた研究。"
+
+[["出典"]]
+"時刻" = "2:46"
+"題" = "The political effects of X's feed algorithm"
+"著者" = "Gauthier ほか, 2026（Nature）"
+"url" = "https://www.nature.com/articles/s41586-026-10098-2"
+"一言" = "X の利用者を「おすすめ」と「時系列」に分け、7週間後の考えを比べた実験。"
+
+[["出典"]]
+"時刻" = "2:46"
+"題" = "The \"Majority Illusion\" in Social Networks"
+"著者" = "Lerman, Yan & Wu, 2016（PLOS ONE）"
+"url" = "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0147617"
+"一言" = "少数の意見が、つながり方しだいで多数派に見えることを示した研究。"
+
+[["出典"]]
+"時刻" = "2:46"
+"題" = "日本語Twitterユーザーのコリアンについての言説の計量的分析"
+"著者" = "高史明, 2014（人文研究）"
+"url" = "http://human.kanagawa-u.ac.jp/gakkai/publ/pdf/no183/18305.pdf"
+"一言" = "2012〜13年の日本語のツイッターで、大量に書いていたアカウントを調べた研究。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "Americans overestimate how many social media users post harmful content"
+"著者" = "Lee, Neumann, Zaki & Hancock, 2025（PNAS Nexus）"
+"url" = "https://doi.org/10.1093/pnasnexus/pgaf310"
+"一言" = "攻撃的なコメントを書いた人の割合を予想してもらい、実際の割合と比べた研究。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "「憲法改正」14%の両極端な意見がネット上では46%に増えるワケ"
+"著者" = "山口真一, 2020（PRESIDENT Online）"
+"url" = "https://president.jp/articles/-/39117"
+"一言" = "日本でも4人に3人が「ネットには攻撃的な人が多い」と感じている、という調査を紹介した記事。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "「国際化と市民の政治参加に関する世論調査 2025」調査報告書"
+"著者" = "早稲田大学, 2026"
+"url" = "https://prj-ipa.w.waseda.jp/wp-content/uploads/2026/04/Report2025.pdf"
+"一言" = "3,009人に、日本に住む外国人は100人中何人だと思うかを聞いた調査。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "Immigration and Redistribution"
+"著者" = "Alesina, Miano & Stantcheva, 2023（Review of Economic Studies）"
+"url" = "https://www.nber.org/papers/w24733"
+"一言" = "6か国で、移民の割合の予想と実際を比べた研究。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "Are judgments of the positional frequencies of letters systematically biased due to availability?"
+"著者" = "Sedlmeier, Hertwig & Gigerenzer, 1998"
+"url" = "https://pure.mpg.de/pubman/item/item_2103061_8/component/file_2103060/PS_Are_1998.pdf"
+"一言" = "「Kで始まる単語」の有名な実験を、あとから確かめ直した研究。"
+
+[["出典"]]
+"時刻" = "4:50"
+"題" = "The perception of dramatic risks: Biased media, but unbiased minds"
+"著者" = "Pachur, 2024（Cognition。大学の発表）"
+"url" = "https://www.tum.de/en/news-and-events/all-news/press-releases/details/risk-perception-influenced-less-by-media-than-previously-thought"
+"一言" = "死因ごとの死者の多さを、人が何をもとに見積もるかを調べた研究。"
+
+[["出典"]]
+"時刻" = "7:04"
+"題" = "外国人の受け入れに対する意識はどう変化しているのか？"
+"著者" = "東京大学社会科学研究所, 2026"
+"url" = "https://csrda.iss.u-tokyo.ac.jp/socialresearch/pr/26PressRelease_2.pdf"
+"一言" = "27〜60歳の人に、2024年と2026年に同じ質問をした調査。"
+
+[["出典"]]
+"時刻" = "7:04"
+"題" = "The Muted Consequences of Correct Information about Immigration"
+"著者" = "Hopkins ほか, 2019"
+"url" = "https://escholarship.org/uc/item/8nc847x1"
+"一言" = "移民の正しい割合を教えても、移民への意見はほとんど変わらなかった実験。"
