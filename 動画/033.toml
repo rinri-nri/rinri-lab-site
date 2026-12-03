@@ -1,0 +1,164 @@
+"番号" = 33
+"題" = "長子・中間子・末っ子、一番損なのは誰？"
+"サムネ" = "033.png"
+"疑問の数" = 12
+"勉強したこと" = ["平等に分けても中間子の時間が減る仕組み", "きょうだいどうしを比べる研究", "生まれ順の幸福のパラドックス"]
+
+[["流れ"]]
+"疑問" = "長子・中間子・末っ子で、一番損をするのはだれ？"
+"分かったこと" = "性格・学歴・収入・寿命・親の時間・幸福度など、20個のランキングで比べた。一番損な順番は、何で比べるかで入れ替わる。"
+
+[["流れ"]]
+"疑問" = "生まれ順で、性格は決まる？"
+"分かったこと" = "アメリカの高校生37万7千人で調べると、生まれ順と性格の結びつきは平均0.02で、ほぼゼロ。長子がしっかりして見えるのは、比べるときにいつも年上だから。"
+
+[["流れ"]]
+"疑問" = "学歴や収入で、損をするのはだれ？"
+"分かったこと" = "ノルウェーでは、4〜5番目の子は1番目の子より、学校に通う年数が平均で約1年短い。収入・管理職・寿命も長子が有利。ただし、太りすぎや高い血圧は長子に多い。"
+
+[["流れ"]]
+"疑問" = "親が平等に時間を分けたら、差はなくなる？"
+"分かったこと" = "なくならない。2歳ずつ離れた3人きょうだいで計算すると、中間子だけ、親をひとりじめできる時期がなく、約1年ぶん少なくなる。"
+
+[["流れ"]]
+"疑問" = "中間子は、親と心が離れる？"
+"分かったこと" = "大人で確かめ直した研究では、差が出なかった。親に好かれやすいのはわずかに下の子で、その差もごく小さい。"
+
+[["流れ"]]
+"疑問" = "幸福度で、損をするのはだれ？"
+"分かったこと" = "東京都足立区の小学4年生では、中間子が一番低かった（10点満点で7.81）。大人では、ノルウェーは長子が一番高く、アメリカとドイツではほとんど差が無い。"
+
+[["流れ"]]
+"疑問" = "結局、一番損なのはだれ？"
+"分かったこと" = "学歴なら末っ子、体の数値なら長子、親の時間なら中間子。一番大事な幸福度では、生まれ順の差はほとんどつかない。"
+
+[["まとめ"]]
+"画像" = "033_summary_01.png"
+"題" = "性格は、生まれ順で決まるのか"
+
+[["まとめ"]]
+"画像" = "033_summary_02.png"
+"題" = "学歴とお金で、損をするのはだれか"
+
+[["まとめ"]]
+"画像" = "033_summary_03.png"
+"題" = "親の時間を平等に分けると、どうなるか"
+
+[["まとめ"]]
+"画像" = "033_summary_04.png"
+"題" = "中間子は、親と遠いのか"
+
+[["まとめ"]]
+"画像" = "033_summary_05.png"
+"題" = "幸福度で、損をするのはだれか"
+
+[["まとめ"]]
+"画像" = "033_summary_06.png"
+"題" = "長子・中間子・末っ子、だれが一番損をするのか"
+
+# 「時刻」はその出典が出る章の頭の見込み。本番の書き出しのあと、VideoProject の 完成/YouTubeチャプター.txt に合わせる
+
+[["出典"]]
+"時刻" = "1:02"
+"題" = "The associations of birth order with personality and intelligence in a representative sample of U.S. high school students"
+"著者" = "Damian & Roberts, 2015（Journal of Research in Personality）"
+"url" = "https://doi.org/10.1016/j.jrp.2015.05.005"
+"一言" = "アメリカの高校生37万7千人で、生まれ順と性格・知能の結びつきを調べた研究。"
+
+[["出典"]]
+"時刻" = "1:02"
+"題" = "Examining the effects of birth order on personality"
+"著者" = "Rohrer, Egloff & Schmukle, 2015（PNAS）"
+"url" = "https://doi.org/10.1073/pnas.1506451112"
+"一言" = "アメリカ・イギリス・ドイツの約2万人で、きょうだいどうしでも性格を比べた研究。"
+
+[["出典"]]
+"時刻" = "2:44"
+"題" = "The More the Merrier? The Effect of Family Size and Birth Order on Children's Education"
+"著者" = "Black, Devereux & Salvanes, 2005（Quarterly Journal of Economics）"
+"url" = "https://doi.org/10.1093/qje/120.2.669"
+"一言" = "ノルウェーの国じゅうの記録で、生まれ順と学校に通った年数を比べた研究。"
+
+[["出典"]]
+"時刻" = "2:44"
+"題" = "The Happiness Paradox of Birth Order"
+"著者" = "Rauf, 2026（Sociological Science）"
+"url" = "https://doi.org/10.15195/v13.a50"
+"一言" = "アメリカの約1万5千人で、生まれ順と収入・幸福度を調べた研究。"
+
+[["出典"]]
+"時刻" = "2:44"
+"題" = "Birth Order and Mortality: A Population-Based Cohort Study"
+"著者" = "Barclay & Kolk, 2015（Demography）"
+"url" = "https://doi.org/10.1007/s13524-015-0377-2"
+"一言" = "スウェーデンの記録で、同じ家のきょうだいの寿命を比べた研究。"
+
+[["出典"]]
+"時刻" = "2:44"
+"題" = "Healthy(?), wealthy, and wise: Birth order and adult health"
+"著者" = "Black, Devereux & Salvanes, 2016（Economics & Human Biology）"
+"url" = "https://doi.org/10.1016/j.ehb.2016.06.005"
+"一言" = "ノルウェーの健康診断の記録と、約14万人の「幸せか」の答えを、生まれ順で比べた研究。"
+
+[["出典"]]
+"時刻" = "2:44"
+"題" = "教育達成にきょうだい構成が与える影響の趨勢分析"
+"著者" = "苫米地なつ帆, 2018（2015年SSM調査報告書3）"
+"url" = "https://www.l.u-tokyo.ac.jp/2015SSM-PJ/03_06.pdf"
+"一言" = "日本で、生まれ順による学歴の差が世代でどう変わったかを調べた研究。"
+
+[["出典"]]
+"時刻" = "5:00"
+"題" = "Parental investment: How an equity motive can produce inequality"
+"著者" = "Hertwig, Davis & Sulloway, 2002（Psychological Bulletin）"
+"url" = "https://doi.org/10.1037/0033-2909.128.5.728"
+"一言" = "平等に分けても、積み上げると差がつくことを示した論文。"
+
+[["出典"]]
+"時刻" = "5:00"
+"題" = "Parent-Child Quality Time: Does Birth Order Matter?"
+"著者" = "Price, 2008（Journal of Human Resources）"
+"url" = "https://doi.org/10.3368/jhr.43.1.240"
+"一言" = "アメリカの生活時間の調査で、親と過ごす時間を生まれ順で比べた研究。"
+
+[["出典"]]
+"時刻" = "5:00"
+"題" = "Birth Order and Delinquency: Evidence from Denmark and Florida"
+"著者" = "Breining ほか, 2020（Journal of Labor Economics）"
+"url" = "https://doi.org/10.1086/704497"
+"一言" = "同じ家の兄弟で、学校の処分や警察の記録を比べた研究。"
+
+[["出典"]]
+"時刻" = "5:00"
+"題" = "No evidence that middleborns feel less close to family and closer to friends than other birth orders"
+"著者" = "Simanko, Rimmer & Pollet, 2020（Heliyon）"
+"url" = "https://doi.org/10.1016/j.heliyon.2020.e03825"
+"一言" = "中間子は家族と遠いのかを、大人で確かめ直した研究。"
+
+[["出典"]]
+"時刻" = "5:00"
+"題" = "Parents favor daughters: A meta-analysis of gender and other predictors of parental differential treatment"
+"著者" = "Jensen & Jorgensen-Wells, 2025（Psychological Bulletin）"
+"url" = "https://doi.org/10.1037/bul0000458"
+"一言" = "親がどの子をひいきするのかを、30の研究・約2万人でまとめた分析。"
+
+[["出典"]]
+"時刻" = "9:18"
+"題" = "Association of Birth Order With Mental Health Problems, Self-Esteem, Resilience, and Happiness Among Children"
+"著者" = "Fukuya ほか, 2021（Frontiers in Psychiatry）"
+"url" = "https://doi.org/10.3389/fpsyt.2021.638088"
+"一言" = "東京都足立区の小学4年生、約3,700人の幸福感を生まれ順で比べた研究。"
+
+[["出典"]]
+"時刻" = "9:18"
+"題" = "Probing Birth-Order Effects on Narrow Traits Using Specification-Curve Analysis"
+"著者" = "Rohrer, Egloff & Schmukle, 2017（Psychological Science）"
+"url" = "https://doi.org/10.1177/0956797617723726"
+"一言" = "ドイツの調査で、人生の満足度などに生まれ順の差があるかを調べた研究。"
+
+[["出典"]]
+"時刻" = "9:18"
+"題" = "Strategic Parenting, Birth Order and School Performance"
+"著者" = "Hotz & Pantano, 2013（NBER 作業論文）"
+"url" = "https://www.nber.org/papers/w19542"
+"一言" = "親のしつけの厳しさが、生まれ順でどう違うかを調べた研究。"
