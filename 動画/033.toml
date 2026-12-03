@@ -56,7 +56,7 @@
 "画像" = "033_summary_06.png"
 "題" = "長子・中間子・末っ子、だれが一番損をするのか"
 
-# 「時刻」はその出典が出る章の頭の見込み。本番の書き出しのあと、VideoProject の 完成/YouTubeチャプター.txt に合わせる
+# 「時刻」はその出典が出る章の頭（VideoProject の 完成/YouTubeチャプター.txt）
 
 [["出典"]]
 "時刻" = "1:02"
@@ -108,56 +108,56 @@
 "一言" = "日本で、生まれ順による学歴の差が世代でどう変わったかを調べた研究。"
 
 [["出典"]]
-"時刻" = "5:00"
+"時刻" = "5:03"
 "題" = "Parental investment: How an equity motive can produce inequality"
 "著者" = "Hertwig, Davis & Sulloway, 2002（Psychological Bulletin）"
 "url" = "https://doi.org/10.1037/0033-2909.128.5.728"
 "一言" = "平等に分けても、積み上げると差がつくことを示した論文。"
 
 [["出典"]]
-"時刻" = "5:00"
+"時刻" = "5:03"
 "題" = "Parent-Child Quality Time: Does Birth Order Matter?"
 "著者" = "Price, 2008（Journal of Human Resources）"
 "url" = "https://doi.org/10.3368/jhr.43.1.240"
 "一言" = "アメリカの生活時間の調査で、親と過ごす時間を生まれ順で比べた研究。"
 
 [["出典"]]
-"時刻" = "5:00"
+"時刻" = "5:03"
 "題" = "Birth Order and Delinquency: Evidence from Denmark and Florida"
 "著者" = "Breining ほか, 2020（Journal of Labor Economics）"
 "url" = "https://doi.org/10.1086/704497"
 "一言" = "同じ家の兄弟で、学校の処分や警察の記録を比べた研究。"
 
 [["出典"]]
-"時刻" = "5:00"
+"時刻" = "5:03"
 "題" = "No evidence that middleborns feel less close to family and closer to friends than other birth orders"
 "著者" = "Simanko, Rimmer & Pollet, 2020（Heliyon）"
 "url" = "https://doi.org/10.1016/j.heliyon.2020.e03825"
 "一言" = "中間子は家族と遠いのかを、大人で確かめ直した研究。"
 
 [["出典"]]
-"時刻" = "5:00"
+"時刻" = "5:03"
 "題" = "Parents favor daughters: A meta-analysis of gender and other predictors of parental differential treatment"
 "著者" = "Jensen & Jorgensen-Wells, 2025（Psychological Bulletin）"
 "url" = "https://doi.org/10.1037/bul0000458"
 "一言" = "親がどの子をひいきするのかを、30の研究・約2万人でまとめた分析。"
 
 [["出典"]]
-"時刻" = "9:18"
+"時刻" = "9:24"
 "題" = "Association of Birth Order With Mental Health Problems, Self-Esteem, Resilience, and Happiness Among Children"
 "著者" = "Fukuya ほか, 2021（Frontiers in Psychiatry）"
 "url" = "https://doi.org/10.3389/fpsyt.2021.638088"
 "一言" = "東京都足立区の小学4年生、約3,700人の幸福感を生まれ順で比べた研究。"
 
 [["出典"]]
-"時刻" = "9:18"
+"時刻" = "9:24"
 "題" = "Probing Birth-Order Effects on Narrow Traits Using Specification-Curve Analysis"
 "著者" = "Rohrer, Egloff & Schmukle, 2017（Psychological Science）"
 "url" = "https://doi.org/10.1177/0956797617723726"
 "一言" = "ドイツの調査で、人生の満足度などに生まれ順の差があるかを調べた研究。"
 
 [["出典"]]
-"時刻" = "9:18"
+"時刻" = "9:24"
 "題" = "Strategic Parenting, Birth Order and School Performance"
 "著者" = "Hotz & Pantano, 2013（NBER 作業論文）"
 "url" = "https://www.nber.org/papers/w19542"
